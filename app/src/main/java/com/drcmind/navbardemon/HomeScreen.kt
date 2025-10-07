@@ -6,7 +6,7 @@ import androidx.compose.runtime.Composable
 
 @Composable
 fun HomeScreen() {
-    Column {
+    Column (){
         Text(text = "Accueil")
 
     }
